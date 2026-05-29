@@ -38,6 +38,10 @@ dependencies:
   ## GetIt
   get_it: 
 
+  ## path
+  path: 
+  path_provider: 
+
 
 
 dev_dependencies:
