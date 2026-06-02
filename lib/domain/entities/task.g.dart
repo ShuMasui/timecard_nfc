@@ -9,8 +9,8 @@ part of 'task.dart';
 _Task _$TaskFromJson(Map<String, dynamic> json) => _Task(
   id: (json['id'] as num).toInt(),
   name: json['name'] as String,
-  nfcTagId: json['nfcTagId'] as String,
-  minorClassId: json['minorClassId'] as String,
+  nfcTagId: (json['nfcTagId'] as num).toInt(),
+  minorClassId: (json['minorClassId'] as num).toInt(),
   createdAt: DateTime.parse(json['createdAt'] as String),
 );
 

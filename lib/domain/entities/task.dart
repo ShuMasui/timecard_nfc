@@ -8,8 +8,8 @@ abstract class Task with _$Task {
   const factory Task({
     required int id,
     required String name,
-    required String nfcTagId,
-    required String minorClassId,
+    required int nfcTagId,
+    required int minorClassId,
     required DateTime createdAt,
   }) = _Task;
 

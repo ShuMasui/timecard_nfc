@@ -15,7 +15,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$Task {
 
- int get id; String get name; String get nfcTagId; String get minorClassId; DateTime get createdAt;
+ int get id; String get name; int get nfcTagId; int get minorClassId; DateTime get createdAt;
 /// Create a copy of Task
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -48,7 +48,7 @@ abstract mixin class $TaskCopyWith<$Res>  {
   factory $TaskCopyWith(Task value, $Res Function(Task) _then) = _$TaskCopyWithImpl;
 @useResult
 $Res call({
- int id, String name, String nfcTagId, String minorClassId, DateTime createdAt
+ int id, String name, int nfcTagId, int minorClassId, DateTime createdAt
 });
 
 
@@ -70,8 +70,8 @@ class _$TaskCopyWithImpl<$Res>
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as int,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,nfcTagId: null == nfcTagId ? _self.nfcTagId : nfcTagId // ignore: cast_nullable_to_non_nullable
-as String,minorClassId: null == minorClassId ? _self.minorClassId : minorClassId // ignore: cast_nullable_to_non_nullable
-as String,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
+as int,minorClassId: null == minorClassId ? _self.minorClassId : minorClassId // ignore: cast_nullable_to_non_nullable
+as int,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
 as DateTime,
   ));
 }
@@ -157,7 +157,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String name,  String nfcTagId,  String minorClassId,  DateTime createdAt)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String name,  int nfcTagId,  int minorClassId,  DateTime createdAt)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Task() when $default != null:
 return $default(_that.id,_that.name,_that.nfcTagId,_that.minorClassId,_that.createdAt);case _:
@@ -178,7 +178,7 @@ return $default(_that.id,_that.name,_that.nfcTagId,_that.minorClassId,_that.crea
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String name,  String nfcTagId,  String minorClassId,  DateTime createdAt)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String name,  int nfcTagId,  int minorClassId,  DateTime createdAt)  $default,) {final _that = this;
 switch (_that) {
 case _Task():
 return $default(_that.id,_that.name,_that.nfcTagId,_that.minorClassId,_that.createdAt);case _:
@@ -198,7 +198,7 @@ return $default(_that.id,_that.name,_that.nfcTagId,_that.minorClassId,_that.crea
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String name,  String nfcTagId,  String minorClassId,  DateTime createdAt)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String name,  int nfcTagId,  int minorClassId,  DateTime createdAt)?  $default,) {final _that = this;
 switch (_that) {
 case _Task() when $default != null:
 return $default(_that.id,_that.name,_that.nfcTagId,_that.minorClassId,_that.createdAt);case _:
@@ -218,8 +218,8 @@ class _Task implements Task {
 
 @override final  int id;
 @override final  String name;
-@override final  String nfcTagId;
-@override final  String minorClassId;
+@override final  int nfcTagId;
+@override final  int minorClassId;
 @override final  DateTime createdAt;
 
 /// Create a copy of Task
@@ -255,7 +255,7 @@ abstract mixin class _$TaskCopyWith<$Res> implements $TaskCopyWith<$Res> {
   factory _$TaskCopyWith(_Task value, $Res Function(_Task) _then) = __$TaskCopyWithImpl;
 @override @useResult
 $Res call({
- int id, String name, String nfcTagId, String minorClassId, DateTime createdAt
+ int id, String name, int nfcTagId, int minorClassId, DateTime createdAt
 });
 
 
@@ -277,8 +277,8 @@ class __$TaskCopyWithImpl<$Res>
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as int,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,nfcTagId: null == nfcTagId ? _self.nfcTagId : nfcTagId // ignore: cast_nullable_to_non_nullable
-as String,minorClassId: null == minorClassId ? _self.minorClassId : minorClassId // ignore: cast_nullable_to_non_nullable
-as String,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
+as int,minorClassId: null == minorClassId ? _self.minorClassId : minorClassId // ignore: cast_nullable_to_non_nullable
+as int,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
 as DateTime,
   ));
 }
