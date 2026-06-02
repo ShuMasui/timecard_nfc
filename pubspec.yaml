@@ -42,6 +42,9 @@ dependencies:
   path: 
   path_provider: 
 
+  ## Logging
+  logger: 
+
 
 
 dev_dependencies:

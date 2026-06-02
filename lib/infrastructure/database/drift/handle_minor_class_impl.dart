@@ -1,35 +1,36 @@
 import 'package:drift/drift.dart';
 import 'package:timecard_nfc/domain/entities/minor_class.dart';
+import 'package:timecard_nfc/domain/entities/result.dart';
 import 'package:timecard_nfc/domain/repositories/handle_minor_class_repository.dart';
 import 'tables/tables.dart';
 
 class HandleMinorClassImpl implements HandleMinorClassRepository {
   @override
-  Future<void> create() {
+  Future<Result<void>> create(MinorClass add) {
     // TODO: implement create
     throw UnimplementedError();
   }
 
   @override
-  Future<void> delete(int id) {
+  Future<Result<void>> delete(int id) {
     // TODO: implement delete
     throw UnimplementedError();
   }
 
   @override
-  Future<bool> hasDuplicate() {
+  Future<Result<bool>> hasDuplicate(MinorClass t) {
     // TODO: implement hasDuplicate
     throw UnimplementedError();
   }
 
   @override
-  Future<MinorClass> read(int id) {
+  Future<Result<MinorClass>> read(int id) {
     // TODO: implement read
     throw UnimplementedError();
   }
 
   @override
-  Future<void> update(MinorClass t) {
+  Future<Result<void>> update(MinorClass t) {
     // TODO: implement update
     throw UnimplementedError();
   }
